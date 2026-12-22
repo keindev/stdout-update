@@ -3,8 +3,7 @@ import tty from 'tty';
 
 import { Terminal } from '../Terminal.js';
 import { UpdateManager } from '../UpdateManager.js';
-// eslint-disable-next-line jest/no-mocks-import
-import { WriteStream } from './__mocks__/WriteStream.mock.js';
+import { WriteStream } from './mocks/WriteStream.mock.js';
 
 const stdout = new WriteStream() as unknown as WriteStream & tty.WriteStream;
 const stderr = new WriteStream() as unknown as WriteStream & tty.WriteStream;

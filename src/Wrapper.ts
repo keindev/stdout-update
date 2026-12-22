@@ -114,6 +114,10 @@ export class Wrapper {
       }
     });
 
-    if (!visible && (rows[rows.length - 1] ?? '').length > 0 && rows.length > 1) rows[rows.length - 2] += rows.pop();
+    if (!visible && rows.length > 1 && (rows[rows.length - 1] ?? '').length > 0) {
+      const lastRow = rows.pop() ?? '';
+
+      rows[rows.length - 2] = (rows[rows.length - 2] ?? '') + lastRow;
+    }
   }
 }

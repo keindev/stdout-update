@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Wrapper Breaks strings longer than "cols" characters 1`] = `
+exports[`Wrapper > Breaks strings longer than "cols" characters 1`] = `
 [
   "The quick brown [31mfox[39m",
   "[31mjumped over [39mthe lazy",
@@ -10,7 +10,7 @@ exports[`Wrapper Breaks strings longer than "cols" characters 1`] = `
 ]
 `;
 
-exports[`Wrapper Breaks strings longer than "cols" characters 2`] = `
+exports[`Wrapper > Breaks strings longer than "cols" characters 2`] = `
 [
   "The",
   "quick",
