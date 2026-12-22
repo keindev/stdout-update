@@ -1,6 +1,6 @@
 {
   "name": "stdout-update",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "description": "Updates the previous output in the terminal. Useful for correct rendering progress bars, animations, etc.",
   "license": "MIT",
   "homepage": "https://github.com/keindev/stdout-update#readme",
@@ -23,10 +23,10 @@
     "update"
   ],
   "bugs": "https://github.com/keindev/stdout-update/issues",
-  "types": "./lib/index.d.ts",
+  "types": "./dist/index.d.ts",
   "type": "module",
   "exports": {
-    ".": "./lib/index.js"
+    ".": "./dist/index.js"
   },
   "repository": {
     "type": "git",
