@@ -1,0 +1,50 @@
+{
+  "cSpell.language": "en,ru",
+  "js/ts.preferences.importModuleSpecifier": "non-relative",
+  "js/ts.tsdk.path": "./node_modules/typescript/dist",
+  "prettier.prettierPath": "./node_modules/prettier",
+  "importSorter.generalConfiguration.sortOnBeforeSave": true,
+  "importSorter.importStringConfiguration.maximumNumberOfImportExpressionsPerLine.count": 120,
+  "importSorter.importStringConfiguration.trailingComma": "multiLine",
+  "importSorter.sortConfiguration.removeUnusedImports": false,
+  "importSorter.sortConfiguration.customOrderingRules.defaultOrderLevel": 20,
+  "importSorter.sortConfiguration.customOrderingRules.defaultNumberOfEmptyLinesAfterGroup": 1,
+  "importSorter.sortConfiguration.customOrderingRules.rules": [
+    {
+      "type": "importMember",
+      "regex": "^$",
+      "orderLevel": 10,
+      "disableSort": true
+    },
+    {
+      "type": "path",
+      "regex": "^(?![_~])[A-Za-z@]{1,}",
+      "orderLevel": 20
+    },
+    {
+      "type": "path",
+      "regex": "^[\\.]{1,}",
+      "orderLevel": 30
+    },
+    {
+      "type": "path",
+      "regex": "^~",
+      "orderLevel": 40
+    },
+    {
+      "type": "path",
+      "regex": "^_",
+      "orderLevel": 50
+    },
+    {
+      "type": "path",
+      "regex": "css$",
+      "orderLevel": 60
+    }
+  ],
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**/*": true
+  }
+}

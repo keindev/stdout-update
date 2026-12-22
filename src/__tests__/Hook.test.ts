@@ -1,18 +1,19 @@
 import ansiEscapes from 'ansi-escapes';
 import tty from 'tty';
-
-// eslint-disable-next-line node/no-extraneous-import
-import { jest } from '@jest/globals';
+import { vi } from 'vitest';
 
 import { Hook } from '../Hook.js';
-// eslint-disable-next-line jest/no-mocks-import
-import { WriteStream } from './__mocks__/WriteStream.mock.js';
+import { WriteStream } from './mocks/WriteStream.mock.js';
 
 const stream = new WriteStream() as unknown as WriteStream & tty.WriteStream;
 const hook = new Hook(stream);
-const callback = jest.fn();
+const callback = vi.fn();
 
 describe('Hook', (): void => {
+  beforeEach((): void => {
+    callback.mockClear();
+  });
+
   it('Activate', (): void => {
     hook.active();
 
@@ -34,7 +35,7 @@ describe('Hook', (): void => {
     stream.write(Buffer.from('line 5', 'utf8'), callback);
     stream.write(new Uint8Array(Buffer.from('line 6', 'utf8')), callback);
 
-    expect(callback.mock.calls.length).toBe(4);
+    expect(callback.mock.calls.length).toBe(3);
   });
 
   it('Deactivate', (): void => {
