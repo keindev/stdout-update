@@ -1,7 +1,7 @@
 import tty from 'tty';
 import { describe, expect, it } from 'vitest';
 
-import { WriteStream } from './WriteStream.mock.js';
+import { WriteStream } from '../__mocks__/WriteStream.mock.js';
 import { Terminal } from '../Terminal.js';
 
 const stdout = new WriteStream() as unknown as WriteStream & tty.WriteStream;

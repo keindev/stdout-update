@@ -2,7 +2,7 @@ import ansiEscapes from 'ansi-escapes';
 import tty from 'tty';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { WriteStream } from './WriteStream.mock.js';
+import { WriteStream } from '../__mocks__/WriteStream.mock.js';
 import { Hook } from '../Hook.js';
 
 const stream = new WriteStream() as unknown as WriteStream & tty.WriteStream;

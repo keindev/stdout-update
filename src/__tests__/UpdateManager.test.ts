@@ -2,7 +2,7 @@ import ansiEscapes from 'ansi-escapes';
 import tty from 'tty';
 import { beforeEach, describe, expect, it } from 'vitest';
 
-import { WriteStream } from './WriteStream.mock.js';
+import { WriteStream } from '../__mocks__/WriteStream.mock.js';
 import { Terminal } from '../Terminal.js';
 import { UpdateManager } from '../UpdateManager.js';
 

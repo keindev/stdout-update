@@ -54,7 +54,7 @@
     "strip-ansi": "^8.0.0"
   },
   "devDependencies": {
-    "@tagproject/shared-config-pkg": "^0.9.10",
+    "@tagproject/shared-config-pkg": "^0.9.11",
     "vitest": "^5.1.2"
   }
 }
