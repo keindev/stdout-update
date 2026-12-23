@@ -1,4 +1,5 @@
 import stripAnsi from 'strip-ansi';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 import { Terminal } from '../Terminal.js';
 import { Wrapper } from '../Wrapper.js';

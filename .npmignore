@@ -1,3 +1,11 @@
+
+
+# !ignorefile-merge block-open @tagproject/shared-config-pkg
+# ---------------------------------------------------------------
+# This block generated automatically
+# @see https://www.npmjs.com/package/ignorefile-merge
+# ---------------------------------------------------------------
+
 **/__benchmark__/**
 **/__mocks__/**
 **/__tests__/**
@@ -28,3 +36,5 @@ codecov.yml
 codegen.yml
 vite.config.ts
 vitest.config.ts
+
+# !ignorefile-merge block-close @tagproject/shared-config-pkg
