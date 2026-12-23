@@ -16,7 +16,6 @@
 .env
 .env.*
 !.env.example
-.eslintcache
 .husky
 .prettierignore
 .prettierrc

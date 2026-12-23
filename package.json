@@ -55,6 +55,7 @@
   },
   "devDependencies": {
     "@tagproject/shared-config-pkg": "^0.9.11",
+    "@types/node": "^26.6.12",
     "vitest": "^5.1.2"
   }
 }
